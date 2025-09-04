@@ -1,0 +1,199 @@
+/* * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+}
+
+.container {
+  width: 90%;
+  margin: 0 auto;
+}
+
+header {
+  display: flex;
+  gap: 20px;
+  padding: 20px 0px;
+  justify-content: end;
+}
+
+.section-1 {
+  display: flex;
+  justify-content: space-between;
+  padding: 80px;
+}
+
+.section-1 div {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.section-1 h2 {
+  line-height: 30px;
+}
+.section-1 button {
+  background: #ff6464;
+  width: 208px;
+  height: 47px;
+  border-radius: 2px;
+  color: white;
+  border-color: #ff6464;
+}
+.section-1 div {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.section-2 div {
+  display: flex;
+  justify-content: space-between;
+  background: #edf7fa; */
+  /* padding: 0px 30px;
+}
+
+.card-1 {
+  display: flex;
+  flex-direction: column;
+  background: rgb(185, 26, 26);
+}
+.card-2 {
+  display: flex;
+  flex-direction: column;
+  background: rgb(185, 26, 26);
+} */
+/* .body{
+  font-family: sans-serif;
+  margin: 40px;
+  background-color: #fafafa;
+  color: #333;
+} */
+/* .section-3-1{
+  display: grid;
+  max-width: 800px;
+  margin: 0 auto;
+} */
+/* h5{
+  margin-bottom: 20px;
+} */
+/* .year{
+  color: white;
+  background-color: black;
+  border-radius: 30px;
+  width: 50px;
+  padding: 3px 8px;
+  font-size: 12px;
+  margin-right: 10px;
+}
+.tag{
+  color: gray;
+  font-size: 12px;
+} */
+/* .s-3{
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 20px;
+  align-items: start;
+  margin-bottom: 40px;
+} */
+/* .s-3 img{
+  width: 150px;
+  height: 100px;
+} */
+/* .s-3 text h3{
+  margin: 0;
+}
+.s-3 h3{ */
+  /* margin: 0;
+} */
+/* p{
+  font-size: 14px;
+  margin-top: 10px;
+  line-height: 1.4;
+} */
+/* body {
+  background-image: url(https://www.shutterstock.com/shutterstock/photos/2450463493/display_1500/stock-photo-kyrgyzstan-money-kyrgyz-soms-money-pack-d-illustration-kgs-banknote-bundle-stacks-concept-2450463493.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  width: 500px;
+  margin: 200px auto;
+  gap: 3px;
+}
+
+.title {
+  background: black;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-weight: bold;
+}
+.item {
+  background: rgb(141, 168, 225);
+  color: white;
+  text-align: start;
+  padding: 20px;
+  padding-left: 20px;
+} */
+
+body {
+  background-image: url('https://www.shutterstock.com/image-photo/kyrgyz-banknotes-denominations-5000-soms-260nw-2181502073.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  width: 500px;
+  margin: 200px auto;
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  gap: 3px;
+  border: 2px solid black;
+}
+
+.title {
+  background: black;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  border: 1px solid #444;
+  font-weight: bold;
+}
+
+.item {
+  background: rgb(103, 103, 131);
+  padding: 20px;
+  text-align: start;
+  padding: 10px;
+  border: 1px solid #444;
+  color: #000;
+  background-color: rgb(238, 120, 185);
+}
+.card{
+  background-color: rgb(238, 240, 127);
+  background: rgb(103, 103, 131);
+  padding: 20px;
+  text-align: start;
+  padding: 10px;
+  border: 1px solid #444;
+  color: #000;
+}
+.code{
+  background: rgb(103, 103, 131);
+  padding: 20px;
+  text-align: start;
+  padding: 10px;
+  border: 1px solid #444;
+  color: #000;
+  background-color: rgb(163, 114, 228);
+}
